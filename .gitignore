@@ -1,0 +1,6 @@
+*.exe
+*.pdb
+*.obj
+*.ilk
+# puzzle inputs are personal
+input.txt
